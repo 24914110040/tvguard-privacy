@@ -2,7 +2,7 @@
 
 **Effective Date:** December 14, 2026  
 **Publisher:** Skystart Digital  
-**Contact:** hemanth.godavarthi.ece@gmail.com  
+**Contact:** support@skystart.in  
 
 ---
 
@@ -49,4 +49,4 @@ TVGuard does not knowingly collect personal information from children under 13 (
 ## 6. Changes to This Policy & Contact
 We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated Effective Date.
 
-For privacy questions or support, contact **Skystart Digital** at **hemanth.godavarthi.ece@gmail.com**.
+For privacy questions or support, contact **Skystart Digital** at **support@skystart.in**.
