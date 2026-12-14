@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TVGuard Privacy Policy — Skystart Digital</title>
+  <style>
+    :root {
+      --bg-primary: #08090d;
+      --bg-card: #121622;
+      --border: #242b3d;
+      --text-primary: #f3f6fc;
+      --text-secondary: #9aa5bd;
+      --accent-blue: #287bff;
+      --accent-violet: #875bff;
+      --accent-green: #25d69a;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Arial, sans-serif;
+      background: radial-gradient(circle at 80% 10%, rgba(40, 123, 255, 0.14), transparent 45%),
+                  radial-gradient(circle at 20% 90%, rgba(135, 91, 255, 0.10), transparent 45%),
+                  var(--bg-primary);
+      color: var(--text-primary);
+      line-height: 1.65;
+      padding: 32px 16px 64px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    header {
+      background: linear-gradient(135deg, rgba(40, 123, 255, 0.16), rgba(135, 91, 255, 0.12));
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+      margin-bottom: 24px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent-green);
+      border: 1px solid rgba(37, 214, 154, 0.45);
+      background: rgba(37, 214, 154, 0.10);
+      border-radius: 999px;
+      padding: 4px 12px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 30px;
+      line-height: 1.2;
+    }
+    .meta {
+      margin: 0;
+      color: var(--text-secondary);
+      font-size: 14px;
+    }
+    section {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 22px 24px;
+      margin-bottom: 16px;
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 19px;
+      color: #ffffff;
+    }
+    p, li {
+      color: var(--text-secondary);
+      font-size: 15px;
+    }
+    strong {
+      color: var(--text-primary);
+    }
+    ul {
+      margin: 8px 0 0;
+      padding-left: 20px;
+    }
+    li + li {
+      margin-top: 8px;
+    }
+    a {
+      color: #5ca2ff;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    code {
+      background: rgba(255, 255, 255, 0.07);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 13px;
+      color: #cbe2ff;
+    }
+    footer {
+      text-align: center;
+      color: var(--text-secondary);
+      font-size: 13px;
+      margin-top: 28px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div class="badge">One TV. Three Layers. Total Privacy.</div>
+      <h1>TVGuard Privacy Policy</h1>
+      <p class="meta">
+        <strong>Effective Date:</strong> December 14, 2026 &nbsp;&bull;&nbsp;
+        <strong>Developer / Publisher:</strong> Skystart Digital &nbsp;&bull;&nbsp;
+        <strong>Contact:</strong> <a href="mailto:hemanth.godavarthi.ece@gmail.com">hemanth.godavarthi.ece@gmail.com</a>
+      </p>
+    </header>
+
+    <section>
+      <h2>1. Overview &amp; Local-First Commitment</h2>
+      <p>TVGuard is a local-first privacy shield, DNS ad/tracker/malware blocker, encrypted DNS client, and on-device application firewall built for Android TV, Google TV, Android phones, foldables, and tablets.</p>
+      <ul>
+        <li><strong>No TVGuard Accounts:</strong> No sign-up, login, email, phone number, or user profile is required or created by TVGuard.</li>
+        <li><strong>No External VPN Servers:</strong> TVGuard uses Android's local <code>VpnService</code> interface solely on your device (<code>tun0</code>) to filter DNS traffic and enforce per-app firewall rules locally. Traffic is never routed through remote TVGuard VPN servers.</li>
+        <li><strong>No Advertising ID &amp; Zero TVGuard Analytics:</strong> TVGuard does <strong>not</strong> use the Android Advertising ID (<code>AD_ID</code>), third-party advertising SDKs, analytics SDKs, or remote crash-reporting telemetry.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>2. Information Processed Strictly On-Device</h2>
+      <p>TVGuard stores and processes the following data <strong>exclusively on your device</strong> inside private Android storage (<code>Room</code> SQLite and <code>DataStore</code>):</p>
+      <ul>
+        <li><strong>Protection &amp; App Preferences:</strong> Filter toggles (Ads, Trackers, Malware, App Firewall), selected DNS resolver, theme choice, auto-start/recovery settings, and update schedules.</li>
+        <li><strong>Blocklists &amp; Custom Rules:</strong> Cached public filter lists, custom allowlist/blocklist entries, and per-app domain rules.</li>
+        <li><strong>Installed App Inventory (<code>QUERY_ALL_PACKAGES</code>):</strong> TVGuard reads installed user and system package names, app labels, icons, and Android UIDs locally solely to power the <strong>Application Internet Firewall</strong>, enforce local <code>VpnService</code> per-app allow/block/bypass routing, and attribute on-device DNS requests on Android 10+. Your installed app list never leaves your device.</li>
+        <li><strong>Optional Local Activity Logs &amp; Statistics:</strong> When enabled, recent blocked/allowed domain queries (capped by your configured limit, default 5,000 entries) and aggregate counters remain strictly on-device and can be cleared anytime.</li>
+        <li><strong>1-Hour Free Trial &amp; Local Entitlement Cache:</strong> Local timestamps for your 1-hour free trial and cached Google Play Pro entitlement metadata.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>3. Outbound Network Connections &amp; Third-Party Services</h2>
+      <p>TVGuard initiates encrypted HTTPS (<code>TLS</code>) connections only for the following user-requested or store-required operations:</p>
+      <ul>
+        <li><strong>Encrypted DNS Resolution (DoH):</strong> Permitted (non-blocked) DNS queries are forwarded over encrypted DNS-over-HTTPS directly from your device to your active DNS provider (such as AdGuard DNS, Cloudflare, Quad9, Mullvad, NextDNS, Control D, CleanBrowsing, Google Public DNS, or a custom DoH URL you configure). That upstream resolver receives the queried domain name and your IP address solely to resolve DNS queries under its own privacy policy. Queries blocked locally by TVGuard never leave your device.</li>
+        <li><strong>Blocklist Updates:</strong> Enabled public or custom <code>https://</code> filter lists are downloaded directly from their upstream maintainers (such as StevenBlack, HaGeZi, OISD, AdGuard, and AdAway).</li>
+        <li><strong>Google Play Billing (In-App Purchases &amp; Subscriptions):</strong> If you purchase <strong>TVGuard Pro</strong> (<code>tvguard_pro_lifetime</code>, <code>tvguard_pro_annual</code>, or <code>tvguard_pro_monthly</code>) or restore prior purchases after your 1-hour free trial, checkout is processed directly by <strong>Google Play</strong>. Google Play collects and processes <strong>Purchase history</strong> and Play Billing SDK transport <strong>Diagnostics</strong> over encrypted HTTPS in accordance with <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> to process transactions and verify active entitlements. TVGuard never sees or stores payment card details.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>4. Data Sharing, Retention &amp; Deletion</h2>
+      <ul>
+        <li><strong>No Sale or Sharing:</strong> Skystart Digital never sells, rents, trades, or shares browsing history, DNS logs, or installed app lists with third parties.</li>
+        <li><strong>Deletion &amp; Control:</strong> You can disable Activity Logging, clear local DNS logs anytime inside the app, or uninstall TVGuard to permanently erase all on-device data. Active Google Play subscriptions can be managed or canceled anytime in your Google Play account settings.</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>5. Children's Privacy</h2>
+      <p>TVGuard does not knowingly collect personal information from children under 13 (or the applicable age of digital consent in your jurisdiction).</p>
+    </section>
+
+    <section>
+      <h2>6. Policy Updates &amp; Contact</h2>
+      <p>We may update this Privacy Policy to reflect app updates or regulatory requirements. Updates will be published on this page with a revised Effective Date.</p>
+      <p>If you have questions about privacy or TVGuard, contact <strong>Skystart Digital</strong> at <a href="mailto:hemanth.godavarthi.ece@gmail.com">hemanth.godavarthi.ece@gmail.com</a>.</p>
+    </section>
+
+    <footer>
+      &copy; 2026 Skystart Digital &bull; TVGuard
+    </footer>
+  </main>
+</body>
+</html>
